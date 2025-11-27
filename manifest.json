@@ -1,9 +1,9 @@
 {
   "vendor": "itglobers",
-  "name": "whatsapp-button",
+  "name": "custom-grid",
   "version": "0.0.1",
-  "title": "Whatsapp Button",
-  "description": "Boton de un componente para usar en Whatsapp, el cual permite a los usuarios iniciar una conversación, recibe 3 parametros: logo, numero y texto.",
+  "title": "Grilla Personalizada",
+  "description": "Grilla que permite cambiar de opciones a discreción del usuario.",
   "builders": {
     "react": "3.x",
     "messages": "1.x",

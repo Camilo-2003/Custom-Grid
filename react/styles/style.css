@@ -1,0 +1,60 @@
+.grid__1,
+.grid__2,
+.grid__3,
+.grid__4 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  border-radius: 10px;
+  width: 95%;
+  margin: 5px auto 30px auto;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+/*medio*/
+.grid__2 > div:nth-child(1) {
+  order: 2;
+}
+.grid__2 > div:nth-child(2) {
+  order: 1;
+}
+.grid__2 > div:nth-child(3) {
+  order: 3;
+}
+/*final*/
+.grid__3 > div:nth-child(1) {
+  order: 3;
+}
+.grid__3 > div:nth-child(2) {
+  order: 1;
+}
+.grid__3 > div:nth-child(3) {
+  order: 2;
+}
+/*inicio, solo cambia el orden de el inicial(default) osea el 1*/
+.grid__4 > div:nth-child(1) {
+  order: 1;
+}
+.grid__4 > div:nth-child(2) {
+  order: 3;
+}
+.grid__4 > div:nth-child(3) {
+  order: 2;
+}
+.grid__title {
+  width: 100%;
+  text-align: center;
+  margin: 10px 0 0 0;
+}
+.grid__big {
+  display: flex;
+  height: auto;
+  margin: 0 12px;
+  width: 42%;
+}
+.grid__small {
+  height: auto;
+  margin: 11px;
+  width: 25%;
+}

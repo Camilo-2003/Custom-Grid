@@ -1,5 +1,7 @@
 {
-  "whatsapp-button": {
-    "component": "WhatsappButton"
+  "custom-grid": {
+    "component": "CustomGrid",
+    "composition": "children",
+    "render": "client"
   }
 }
