@@ -68,27 +68,29 @@ Asegúrate de que la aplicación del componente esté declarada como dependencia
 El componente se utiliza como un bloque de contenedor que espera hijos (los 5 bloques que quieres mostrar).
 
 ```json
-"custom-grid": {
-    "title": "Grilla Personalizada",
-    "props": {
-      "blockClass": "custom-grid"
+{
+  "custom-grid": {
+      "title": "Grilla Personalizada",
+      "props": {
+        "blockClass": "custom-grid"
+      },
+      "children": [
+        "image#grid__one",
+        "image#grid__two",
+        "image#grid__three",
+        "image#grid__four",
+        "image#grid__five"
+      ]
     },
-    "children": [
-      "image#grid__one",
-      "image#grid__two",
-      "image#grid__three",
-      "image#grid__four",
-      "image#grid__five"
-    ]
-  },
-  "image#grid__one": {
-    "title": "Grid Image One",
-    "props": {
-      "src": "assets/products/controles/control-5.webp",
-      "blockClass": "custom-grid__item"
+    "image#grid__one": {
+      "title": "Grid Image One",
+      "props": {
+        "src": "assets/products/controles/control-5.webp",
+        "blockClass": "custom-grid__item"
+      }
     }
-  }
   // otros 4 bloques similares
+}
 ```
 
 ## Requerimientos de Hijos
